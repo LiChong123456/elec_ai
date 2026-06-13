@@ -1,0 +1,23 @@
+# 核心依赖
+pandas>=3.0
+numpy>=2.0
+openpyxl>=3.1
+python-dotenv>=1.0
+openai>=2.0
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+ezdxf>=1.4
+
+# OCR 与图像处理
+opencv-python-headless>=4.10
+easyocr>=1.7
+pillow>=10.0
+
+# PaddleOCR（可选，用于表格 OCR 备选方案）
+# paddleocr>=3.4
+# paddlepaddle>=3.3
+
+# PyTorch（EasyOCR 依赖，按平台选择安装方式）
+# torch>=2.0
+# torchvision>=0.15

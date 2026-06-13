@@ -1,0 +1,14 @@
+﻿# 与 .gitignore 同步，减少 Cursor 索引体积
+.env
+elec_ai_py311/
+venv/
+.venv/
+__pycache__/
+output/
+data/input/
+paddle_models/
+.paddleocr/
+.paddlex/
+*.dxf
+*.dwg
+*.xlsx
